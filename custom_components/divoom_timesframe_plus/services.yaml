@@ -1,0 +1,12 @@
+send_text:
+  name: Text anzeigen
+  description: Sendet eine Textnachricht an den TimesFrame.
+  fields:
+    text:
+      required: true
+      selector:
+        text:
+    color:
+      default: '#00FF00'
+      selector:
+        text:
