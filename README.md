@@ -17,4 +17,6 @@ data:
 
 Keep the device API on a trusted local network. Do not expose port 9000 to the internet. This version has not been runtime-tested in Home Assistant.
 
-Before publishing, set the manifest documentation URL to your actual repository URL.
+
+## 0.2.0 experimental controls
+Adds display power buttons, brightness slider, numeric clock selection and a text input. Commands are not hardware-tested. Existing sensor IDs are unchanged. RGB and image/dashboard transport are not implemented. The text action can be used in HA automations to send sensor values; visual delivery depends on the active clock and firmware.
