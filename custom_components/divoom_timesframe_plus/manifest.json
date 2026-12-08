@@ -3,7 +3,7 @@
   "name": "Divoom TimesFrame Plus",
   "version": "0.1.1",
   "config_flow": true,
-  "documentation": "https://github.com/topics/divoom",
+  "documentation": "https://github.com/Adi2wavy/divoom-timesframe-plus",
   "iot_class": "local_polling",
   "requirements": [],
   "codeowners": []
